@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<!--
+  =============================================================
+  Aaditya Munshi — PORTFOLIO  ·  index.html
+  =============================================================
+  HOW TO EDIT:
+  - Search for the word "PLACEHOLDER" to find everything you
+    should replace with your own info.
+  - Text you can safely change is between the > < of each tag.
+  - Links are in href="..." attributes.
+  - To add/remove a project, copy one whole <li class="project"> row.
+  - Animations use data-reveal / data-magnetic hooks + GSAP
+    (loaded via CDN at the bottom). No build step needed.
+  =============================================================
+-->
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+<!-- PLACEHOLDER: page title shown in the browser tab -->
+<title>Aaditya Munshi — Portfolio</title>
+
+<!-- PLACEHOLDER: description used when the link is shared -->
+<meta name="description" content="Portfolio of Aaditya Munshi — Finance student, builder, and lifelong learner." />
+<meta name="author" content="Aaditya Munshi" />
+
+<!-- Social share preview (Open Graph) -->
+<meta property="og:title" content="Aaditya Munshi — Portfolio" />
+<meta property="og:description" content="Finance student, builder, and lifelong learner." />
+<meta property="og:type" content="website" />
+
+<!-- Favicon: a simple SVG mark, no image file needed -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 fill=%22%23151310%22/><text x=%2250%22 y=%2270%22 font-family=%22Georgia,serif%22 font-size=%2258%22 fill=%22%23f0ece2%22 text-anchor=%22middle%22>A</text></svg>" />
+
+<!-- Fonts: Fraunces (display serif) + Public Sans (body/UI) -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+
+<link rel="stylesheet" href="styles.css" />
+
+<!-- Hook so CSS hides reveal elements only when JS is available (no-JS fallback shows everything). -->
+<script>document.documentElement.classList.add('has-js');</script>
+</head>
+<body>
+
+<!-- ============================= NAV ============================= -->
+<header class="nav" id="top">
+  <div class="nav__inner container">
+    <!-- PLACEHOLDER: your initials or short name -->
+    <a href="#top" class="nav__brand" aria-label="Home" data-magnetic>Aaditya&nbsp;Munshi</a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#about"><span class="nav__num">01</span>About</a>
+      <a href="#approach"><span class="nav__num">02</span>Approach</a>
+      <a href="#work"><span class="nav__num">03</span>Work</a>
+      <a href="#skills"><span class="nav__num">04</span>Skills</a>
+      <a href="#education"><span class="nav__num">05</span>Education</a>
+      <a href="#contact"><span class="nav__num">06</span>Contact</a>
+    </nav>
+
+    <div class="nav__actions">
+      <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle theme">
+        <svg class="theme-icon-light" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="theme-icon-dark" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      </button>
+      <button id="menu-toggle" class="icon-btn menu-toggle" aria-label="Open menu" aria-expanded="false">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- ============================= HERO ============================= -->
+  <section class="hero container">
+    <div class="hero__meta" data-reveal>
+      <span>Portfolio</span>
+      <span>Finance &amp; Software</span>
+      <span>Vancouver, CA</span>
+    </div>
+
+    <div class="hero__body">
+      <div class="hero__text">
+        <p class="hero__eyebrow" data-reveal>Available for internships &amp; collaboration</p>
+        <!-- PLACEHOLDER: your full name -->
+        <h1 class="hero__name" data-reveal data-split>Aaditya Munshi</h1>
+        <!-- PLACEHOLDER: your tagline -->
+        <p class="hero__tagline" data-reveal>
+          A finance student who builds software — turning messy, real-world
+          problems into tools that actually get used.
+        </p>
+
+        <div class="hero__cta" data-reveal>
+          <a href="#work" class="btn btn--solid" data-magnetic>Selected work</a>
+          <!-- PLACEHOLDER: link your resume (drop a resume.pdf in this folder) -->
+          <a href="#" class="btn btn--line" data-magnetic>Résumé</a>
+        </div>
+      </div>
+
+      <aside class="hero__side" data-reveal>
+        <!--
+          PLACEHOLDER: To use a photo, replace the .portrait__mark div with:
+          <img src="photo.jpg" alt="Aaditya Munshi" class="portrait__img" />
+        -->
+        <figure class="portrait">
+          <div class="portrait__mark" aria-hidden="true">AM</div>
+          <figcaption class="portrait__cap">
+            <span>Aaditya Munshi</span>
+            <span>Est. 2005</span>
+          </figcaption>
+        </figure>
+        <ul class="hero__links">
+          <li><a href="mailto:aadityamunshi@gmail.com">Email<span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://github.com/aaditya-munshi">GitHub<span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.linkedin.com/in/aaditya-munshi-731275227/">LinkedIn<span aria-hidden="true">↗</span></a></li>
+        </ul>
+      </aside>
+    </div>
+
+    <a href="#about" class="hero__scroll" aria-label="Scroll to content" data-reveal>
+      <span>Scroll</span>
+      <svg width="12" height="26" viewBox="0 0 12 26" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M6 0v22M1 17l5 6 5-6"/></svg>
+    </a>
+  </section>
+
+  <!-- ============================= ABOUT ============================= -->
+  <section id="about" class="section container">
+    <header class="section__head" data-reveal>
+      <p class="section__eyebrow"><span class="section__idx">01</span> About</p>
+      <h2 class="section__title">Finance by study,<br />builder by habit.</h2>
+    </header>
+    <div class="about">
+      <div class="about__text" data-reveal>
+        <!-- PLACEHOLDER: your bio -->
+        <p>
+          I'm a first-year Finance student at Douglas College with a habit of
+          reaching for code whenever something feels slower than it should be.
+          Most of what I build starts as a small annoyance and ends as a tool
+          somebody actually keeps using.
+        </p>
+        <p>
+          I care about the unglamorous parts — clean data, clear numbers, and
+          interfaces that don't get in the way. Outside coursework you'll find
+          me on side projects, martial arts, or reading about markets and AI.
+        </p>
+      </div>
+      <dl class="about__facts" data-reveal>
+        <!-- PLACEHOLDER: quick facts -->
+        <div><dt>School</dt><dd>Douglas College</dd></div>
+        <div><dt>Year</dt><dd>First year</dd></div>
+        <div><dt>Based in</dt><dd>Vancouver, Canada</dd></div>
+        <div><dt>Focus</dt><dd>Fintech · AI · Product</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============================= APPROACH ============================= -->
+  <section id="approach" class="section container">
+    <header class="section__head" data-reveal>
+      <p class="section__eyebrow"><span class="section__idx">02</span> Approach</p>
+      <h2 class="section__title">How I work.</h2>
+    </header>
+    <ol class="approach">
+      <!-- PLACEHOLDER: tweak these steps to describe your process -->
+      <li class="approach__row" data-reveal>
+        <span class="approach__num">01</span>
+        <h3 class="approach__title">Understand</h3>
+        <p class="approach__desc">Start with the real problem, not the feature request. Talk to whoever feels the pain, and define what "done" actually means before writing a line.</p>
+      </li>
+      <li class="approach__row" data-reveal>
+        <span class="approach__num">02</span>
+        <h3 class="approach__title">Design</h3>
+        <p class="approach__desc">Sketch the simplest thing that could work. Weigh the trade-offs honestly and pick the version I can ship and defend.</p>
+      </li>
+      <li class="approach__row" data-reveal>
+        <span class="approach__num">03</span>
+        <h3 class="approach__title">Build</h3>
+        <p class="approach__desc">Get a working version in front of real inputs fast, then tighten. Test against the ugly edge cases, not the happy path.</p>
+      </li>
+      <li class="approach__row" data-reveal>
+        <span class="approach__num">04</span>
+        <h3 class="approach__title">Iterate</h3>
+        <p class="approach__desc">Measure, learn, and cut what isn't earning its place. A project is never finished — just better than last week.</p>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ============================= WORK ============================= -->
+  <section id="work" class="section container">
+    <header class="section__head" data-reveal>
+      <p class="section__eyebrow"><span class="section__idx">03</span> Selected work</p>
+      <h2 class="section__title">Things I've built.</h2>
+    </header>
+    <ul class="projects">
+
+      <!-- PROJECT ROW (copy this whole <li> to add more) -->
+      <li class="project" data-reveal>
+        <div class="project__lead">
+          <span class="project__idx">01</span>
+          <h3 class="project__title">DS Stat-Sheet Scanner</h3>
+        </div>
+        <div class="project__body">
+          <p class="project__desc">
+            Upload a photo of a printed stat-sheet full of hand-written tallies and it
+            reads, totals each section, and exports a clean Excel file — cutting the
+            manual count that used to take hours down to seconds.
+          </p>
+          <ul class="project__tags">
+            <li>Python</li><li>Flask</li><li>SQLite</li><li>OpenCV</li>
+          </ul>
+        </div>
+        <div class="project__links">
+          <span class="project__year">2024</span>
+          <a href="#">Live<span aria-hidden="true"> ↗</span></a>
+          <a href="#">Code<span aria-hidden="true"> ↗</span></a>
+        </div>
+      </li>
+
+      <li class="project" data-reveal>
+        <div class="project__lead">
+          <span class="project__idx">02</span>
+          <h3 class="project__title">Project Two</h3>
+        </div>
+        <div class="project__body">
+          <p class="project__desc">
+            <!-- PLACEHOLDER -->
+            A short, specific description — what it does, who it's for, and the one
+            result you're proud of. One or two sentences is plenty.
+          </p>
+          <ul class="project__tags">
+            <li>JavaScript</li><li>React</li><li>API</li>
+          </ul>
+        </div>
+        <div class="project__links">
+          <span class="project__year">2024</span>
+          <a href="#">Live<span aria-hidden="true"> ↗</span></a>
+          <a href="#">Code<span aria-hidden="true"> ↗</span></a>
+        </div>
+      </li>
+
+      <li class="project" data-reveal>
+        <div class="project__lead">
+          <span class="project__idx">03</span>
+          <h3 class="project__title">Project Three</h3>
+        </div>
+        <div class="project__body">
+          <p class="project__desc">
+            <!-- PLACEHOLDER -->
+            One more project. Keep the language plain and concrete — what problem,
+            what you did, what happened.
+          </p>
+          <ul class="project__tags">
+            <li>HTML</li><li>CSS</li><li>Design</li>
+          </ul>
+        </div>
+        <div class="project__links">
+          <span class="project__year">2023</span>
+          <a href="#">Live<span aria-hidden="true"> ↗</span></a>
+          <a href="#">Code<span aria-hidden="true"> ↗</span></a>
+        </div>
+      </li>
+
+    </ul>
+  </section>
+
+  <!-- ============================= SKILLS ============================= -->
+  <section id="skills" class="section container">
+    <header class="section__head" data-reveal>
+      <p class="section__eyebrow"><span class="section__idx">04</span> Skills</p>
+      <h2 class="section__title">What I work with.</h2>
+    </header>
+    <div class="skills">
+      <!-- PLACEHOLDER: add/remove groups and items freely -->
+      <div class="skills__col" data-reveal>
+        <h3 class="skills__label">Languages</h3>
+        <ul class="skills__list">
+          <li>Python</li><li>JavaScript</li><li>HTML &amp; CSS</li><li>SQL</li>
+        </ul>
+      </div>
+      <div class="skills__col" data-reveal>
+        <h3 class="skills__label">Tools &amp; Tech</h3>
+        <ul class="skills__list">
+          <li>Git</li><li>VS Code</li><li>Node.js</li><li>Local &amp; cloud LLMs</li><li>Excel</li>
+        </ul>
+      </div>
+      <div class="skills__col" data-reveal>
+        <h3 class="skills__label">Strengths</h3>
+        <ul class="skills__list">
+          <li>Problem solving</li><li>Teamwork</li><li>Communication</li><li>Attention to detail</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= ACHIEVEMENTS + EDUCATION ============================= -->
+  <section id="education" class="section container">
+    <header class="section__head" data-reveal>
+      <p class="section__eyebrow"><span class="section__idx">05</span> Background</p>
+      <h2 class="section__title">Education &amp; activities.</h2>
+    </header>
+
+    <div class="background">
+      <ol class="timeline" data-reveal>
+        <!-- PLACEHOLDER: education history -->
+        <li class="timeline__item">
+          <span class="timeline__date">2023 — Present</span>
+          <div class="timeline__body">
+            <h3>Douglas College</h3>
+            <p>Diploma in Finance. Relevant coursework in financial accounting, economics, and business analytics.</p>
+          </div>
+        </li>
+        <li class="timeline__item">
+          <span class="timeline__date">2019 — 2023</span>
+          <div class="timeline__body">
+            <h3>Secondary School</h3>
+            <p>Graduated with a focus on mathematics and computing. Clubs and activities worth a line here.</p>
+          </div>
+        </li>
+      </ol>
+
+      <ul class="notes" data-reveal>
+        <!-- PLACEHOLDER: awards, activities, certifications -->
+        <li class="note">
+          <span class="note__cat">Award</span>
+          <div class="note__body">
+            <h3>Award or honour name</h3>
+            <p>One line on what it was for and when.</p>
+          </div>
+        </li>
+        <li class="note">
+          <span class="note__cat">Certificate</span>
+          <div class="note__body">
+            <h3>Certification or course</h3>
+            <p>Issuing organization — year.</p>
+          </div>
+        </li>
+        <li class="note">
+          <span class="note__cat">Activity</span>
+          <div class="note__body">
+            <h3>Club, volunteering or leadership role</h3>
+            <p>What you did and the impact you had.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============================= CONTACT ============================= -->
+  <section id="contact" class="section container contact">
+    <header class="section__head" data-reveal>
+      <p class="section__eyebrow"><span class="section__idx">06</span> Contact</p>
+    </header>
+    <div class="contact__inner">
+      <h2 class="contact__title" data-reveal>Have something<br />worth building?</h2>
+      <!-- PLACEHOLDER: your email -->
+      <a href="mailto:aadityamunshi@gmail.com" class="contact__email" data-reveal data-magnetic>
+        aadityamunshi@gmail.com<span aria-hidden="true">↗</span>
+      </a>
+      <ul class="contact__socials" data-reveal>
+        <li><a href="https://github.com/aaditya-munshi">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/aaditya-munshi-731275227/">LinkedIn</a></li>
+        <li><a href="mailto:aadityamunshi@gmail.com">Email</a></li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<!-- ============================= FOOTER ============================= -->
+<footer class="footer container">
+  <p class="footer__copy">© <span id="year"></span> Aaditya Munshi</p>
+  <p class="footer__colophon">Set in Fraunces &amp; Public Sans</p>
+  <a href="#top" class="footer__top" data-magnetic>Back to top <span aria-hidden="true">↑</span></a>
+</footer>
+
+<!-- ============================= LIBRARIES (CDN, no build step) ============================= -->
+<!-- Lenis: smooth scrolling · GSAP + ScrollTrigger: entrance & scroll animations -->
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
